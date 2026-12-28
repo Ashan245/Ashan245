@@ -15,9 +15,9 @@
 
 </div>
 
----
+<img width="100%" src="https://raw.githubusercontent.com/Ashan245/Ashan245/main/divider.svg" alt=""/>
 
-## 🧑‍💻 About Me
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" alt=""/> About Me
 
 ```yaml
 name: Ashan
@@ -28,13 +28,17 @@ ask_me_about: "Anything tech"
 fun_fact: "I turn ideas into code ⚡"
 ```
 
-## 🛠️ Tech Stack
+<img width="100%" src="https://raw.githubusercontent.com/Ashan245/Ashan245/main/divider.svg" alt=""/>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="32" alt=""/> Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,php,mysql,git,github,vscode&perline=6" alt="skills"/>
 </div>
 
-## 📊 GitHub Stats
+<img width="100%" src="https://raw.githubusercontent.com/Ashan245/Ashan245/main/divider.svg" alt=""/>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" alt=""/> GitHub Stats
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ashan245&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
@@ -43,13 +47,27 @@ fun_fact: "I turn ideas into code ⚡"
   <img src="https://streak-stats.demolab.com?user=Ashan245&theme=tokyonight&hide_border=true" alt="streak"/>
 </div>
 
-## 🐍 Contribution Snake
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4c8/512.gif" width="32" alt=""/> Activity Graph
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ashan245&theme=tokyo-night&hide_border=true&area=true" alt="activity"/>
+
+<img width="100%" src="https://raw.githubusercontent.com/Ashan245/Ashan245/main/divider.svg" alt=""/>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="32" alt=""/> Contribution Snake
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashan245/Ashan245/output/snake-dark.svg"/>
     <img width="100%" src="https://raw.githubusercontent.com/Ashan245/Ashan245/output/snake.svg" alt="snake"/>
   </picture>
+</div>
+
+<div align="center">
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="60" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f389/512.gif" width="60" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="60" alt=""/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2575FC&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!;Don't+forget+to+follow+%E2%AD%90;Happy+coding+%F0%9F%92%BB" alt="bye"/>
+
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:6a11cb,100:0f2027&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70" alt="footer"/>
